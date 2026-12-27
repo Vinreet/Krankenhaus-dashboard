@@ -38,7 +38,7 @@ krankenhaus-dashboard
 │   ├── raw/krankenhaeuser_deutschland.csv        Originaldaten Destatis
 │   └── clean/krankenhaus_deutschland_clean.csv   bereinigte Daten
 ├── 01_datenbereinigung.ipynb                     Python-Bereinigung und Qualitätsprüfung
-├── krankenhaus_dashboard.pbix                    Power-BI-Dashboard
+├── krankenhaus-dashboard.pbix                    Power-BI-Dashboard
 ├── dashboard.png                                 Screenshot
 └── README.md
 ```
