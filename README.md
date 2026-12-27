@@ -18,7 +18,7 @@ Personal practice project: a Power BI dashboard on public German hospital statis
 1. **Daten / Data:** Download der Tabelle 23111-0001 aus GENESIS-Online (CSV, unverändert in `data/raw/`).
 2. **Bereinigung / Cleaning:** Python (pandas) im Notebook `01_datenbereinigung.ipynb`: Titel- und Fußzeilen entfernt, Statusspalten geprüft und entfernt, Zahlenformate umgewandelt. Ergebnis in `data/clean/`.
 3. **Datenqualität / Data quality:** Vollständigkeit (0 fehlende Werte), Eindeutigkeit (0 doppelte Jahre), Plausibilität (Auslastung 0–100 %), Konsistenz (Auslastung und Verweildauer selbst nachberechnet: stimmen für alle 15 Jahre mit Destatis überein).
-4. **Dashboard:** Power BI Desktop (`krankenhaus_dashboard.pbix`) mit 5 KPIs für 2024 und 5 Zeitreihen.
+4. **Dashboard:** Power BI Desktop (`krankenhaus-dashboard.pbix`) mit 5 KPIs für 2024 und 5 Zeitreihen.
 
 ## KPI-Definitionen / KPI definitions
 
